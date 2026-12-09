@@ -1,6 +1,6 @@
 cask "docktor" do
-  version "0.16.3"
-  sha256 "f8aa8e4acc154f6242d80811bb65a5d58a8556f8e79533a52138fe83a6b483d4"
+  version "0.16.4"
+  sha256 "14192f375e9cf1a810975f5825e780b67680d18196b1c12e359461a2a412e98d"
 
   url "https://github.com/petercsauer/docktor-releases/releases/download/v#{version}/docktor-#{version}.dmg"
   name "docktor"
