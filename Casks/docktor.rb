@@ -1,6 +1,6 @@
 cask "docktor" do
-  version "0.16.4"
-  sha256 "14192f375e9cf1a810975f5825e780b67680d18196b1c12e359461a2a412e98d"
+  version "0.16.5"
+  sha256 "fcb4609a639648d038d55c1bbb8c95d5710c4efe69bca8b04e45a8219bc574d1"
 
   url "https://github.com/petercsauer/docktor-releases/releases/download/v#{version}/docktor-#{version}.dmg"
   name "docktor"
@@ -19,6 +19,10 @@ cask "docktor" do
   depends_on macos: :tahoe # macOS 26.0 (Tahoe) or later
 
   app "docktor.app"
+
+  # Quitting docktor first lets Dock Pro put the real Dock back before zap
+  # deletes its saved Dock settings in Application Support.
+  uninstall quit: "focusfoundry.docktor"
 
   zap trash: [
     "~/Library/Application Support/docktor",
